@@ -23,6 +23,8 @@ test("homepage includes trust and policy links", () => {
   assert.match(html, /Refund Policy/);
   assert.match(html, /Privacy Policy/);
   assert.match(html, /Terms/);
+  assert.match(html, /https:\/\/www\.maplecastshop\.com\/privacy/);
+  assert.match(html, /https:\/\/www\.maplecastshop\.com\/terms/);
   assert.match(html, /mailto:/);
 });
 
