@@ -133,6 +133,28 @@ h1 span {
   text-decoration: none;
 }
 
+.hero-highlights {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px 9px;
+  margin: -3px 0 20px;
+  padding: 0;
+  list-style: none;
+}
+
+.hero-highlights li {
+  padding: 4px 9px;
+  border-left: 2px solid var(--clay);
+  border-radius: 3px 6px 6px 3px;
+  color: var(--clay-dark);
+  background: var(--sand);
+  font-size: .875rem;
+  font-weight: 750;
+}
+
+.hero-highlights a { text-decoration-thickness: 1px; }
+.hero-highlights a:hover { color: var(--ink); }
+
 .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; }
 .button-bright, .button-dark { color: var(--light-ink); background: var(--dark); }
 .button-bright:hover, .button-dark:hover { background: #43382f; }
