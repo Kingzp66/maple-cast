@@ -1,6 +1,8 @@
-# Maple Cast · Claude 会员咨询
+# 枫叶代充
 
-www.maplecastshop.com 的中文 Claude 代充、成品号和纯净使用环境教程咨询页面。页面使用静态 HTML、CSS 和 JavaScript，套餐价格与额度以 [Claude 官方定价](https://claude.com/pricing)为依据。咨询通过页面公布的微信号进行。
+www.maplecastshop.com 的 ChatGPT 与 Claude 会员咨询页面，包含人民币参考价、代充流程、Claude 成品号咨询和环境教程。咨询通过页面公布的微信号进行。
+
+页面的人民币月付参考价按 2026 年 11 月 30 日查看的 [星桥订阅](https://xingqiaosub.com/) 调整。套餐功能参考 [ChatGPT](https://chatgpt.com/pricing/) 和 [Claude](https://claude.com/pricing) 的官方说明。
 
 ## 本地运行
 

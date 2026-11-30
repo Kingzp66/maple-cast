@@ -17,7 +17,7 @@ html { scroll-behavior: smooth; }
 body { margin: 0; color: var(--ink); background: var(--night); line-height: 1.6; }
 a { color: inherit; text-underline-offset: .2em; }
 button { font: inherit; }
-h1, h2, h3, p { margin: 0; }
+h1, h2, h3, h4, p { margin: 0; }
 :focus-visible { outline: 3px solid #5289f5; outline-offset: 4px; }
 .shell { width: min(1120px, calc(100% - 64px)); margin-inline: auto; }
 
@@ -63,22 +63,22 @@ h1, h2, h3, p { margin: 0; }
 }
 
 .brand-mark {
-  display: flex;
-  align-items: end;
-  justify-content: center;
-  gap: 3px;
+  display: grid;
   width: 29px;
   height: 29px;
-  padding-bottom: 7px;
+  place-items: center;
   border: 1px solid #bdf3de69;
   border-radius: 8px;
   background: #bdf3de12;
 }
 
-.brand-mark i { width: 3px; border-radius: 2px; background: var(--mint); }
-.brand-mark i:nth-child(1) { height: 5px; }
-.brand-mark i:nth-child(2) { height: 9px; }
-.brand-mark i:nth-child(3) { height: 13px; }
+.brand-mark::before {
+  width: 18px;
+  height: 18px;
+  background: var(--mint);
+  clip-path: polygon(50% 0, 63% 24%, 76% 14%, 73% 42%, 96% 37%, 88% 59%, 100% 64%, 56% 80%, 54% 100%, 46% 100%, 46% 80%, 0 64%, 12% 59%, 4% 37%, 27% 42%, 24% 14%, 37% 24%);
+  content: "";
+}
 
 .header nav { gap: clamp(14px, 2.6vw, 34px); }
 .header nav a { color: #e1e8f6; font-size: .9375rem; text-decoration: none; }
@@ -132,6 +132,9 @@ h1 {
   text-decoration: none;
 }
 
+.hero-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.button-quiet { color: white; border-color: #e4edff62; }
+.button-quiet:hover { background: #ffffff14; }
 .button-bright { color: #112e29; background: var(--mint); }
 .button-bright:hover { background: #d1f9eb; }
 .button-outline { color: #253f74; border-color: #b7c4dd; background: white; }
@@ -195,6 +198,33 @@ h1 {
 .section-heading > p { max-width: 20rem; color: var(--muted); font-size: .9375rem; }
 h2 { font-size: clamp(1.875rem, 3.3vw, 2.875rem); letter-spacing: -.052em; line-height: 1.18; }
 
+
+.catalog-group { scroll-margin-top: 18px; }
+.catalog-group + .catalog-group { margin-top: 34px; }
+.catalog-group > h3, .catalog-heading { margin-bottom: 13px; }
+.catalog-group h3 { font-size: clamp(1.25rem, 2vw, 1.6rem); letter-spacing: -.025em; }
+.catalog-heading { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 5px 12px; }
+.catalog-heading a { color: var(--accent); font-size: .9375rem; }
+
+.tier-label { margin: 6px 0 9px; color: var(--muted); font-size: .875rem; }
+.tier-options { display: grid; gap: 6px; margin-top: auto; }
+.tier-options a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px 12px;
+  min-height: 44px;
+  padding: 6px 9px;
+  border: 1px solid #b7c4dd;
+  border-radius: 6px;
+  color: #253f74;
+  text-decoration: none;
+  font-size: .875rem;
+}
+
+.tier-options a:hover { background: #eff4fc; }
+.tier-options strong { font-variant-numeric: tabular-nums; white-space: nowrap; }
+
 .plan-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 17px; }
 .plan {
   display: flex;
@@ -207,13 +237,12 @@ h2 { font-size: clamp(1.875rem, 3.3vw, 2.875rem); letter-spacing: -.052em; line-
 }
 
 .plan-featured { border-color: #8ca7d4; background: #eff4ff; }
-.plan h3 { font-size: 1.375rem; line-height: 1.25; letter-spacing: -.025em; }
-.plan-scenario, .billing { color: var(--muted); font-size: .9375rem; }
+.plan h4 { font-size: 1.375rem; line-height: 1.25; letter-spacing: -.025em; }
+.plan-scenario { color: var(--muted); font-size: .9375rem; }
 .plan-scenario { margin-top: 6px; }
 .price { margin-top: 17px; }
 .price strong { font-size: 2.75rem; letter-spacing: -.085em; line-height: 1; }
-.price span { color: var(--muted); }
-.billing { min-height: 1.5rem; margin-top: 2px; }
+.price span { margin-inline-start: .16em; color: var(--muted); }
 
 .plan ul {
   display: grid;
@@ -232,11 +261,14 @@ h2 { font-size: clamp(1.875rem, 3.3vw, 2.875rem); letter-spacing: -.052em; line-
 .source-note a, .faq-list p a { color: var(--accent); }
 
 
+.flow-section { padding-block: 48px; background: #eef3fb; }
+.flow-steps { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+
 .environment-section { padding-block: 48px; background: #eef3fb; }
 .environment-layout { display: grid; grid-template-columns: .85fr 1.15fr; align-items: start; gap: clamp(22px, 5vw, 68px); }
 .environment-intro > p { max-width: 26rem; margin-block: 12px 20px; color: var(--muted); }
-.environment-steps { display: grid; gap: 12px; margin: 0; padding: 0; list-style: none; counter-reset: steps; }
-.environment-steps li {
+.step-list { display: grid; gap: 12px; margin: 0; padding: 0; list-style: none; counter-reset: steps; }
+.step-list li {
   position: relative;
   padding: 14px 18px 14px 55px;
   border: 1px solid var(--line);
@@ -245,7 +277,7 @@ h2 { font-size: clamp(1.875rem, 3.3vw, 2.875rem); letter-spacing: -.052em; line-
   counter-increment: steps;
 }
 
-.environment-steps li::before {
+.step-list li::before {
   position: absolute;
   top: 16px;
   left: 16px;
@@ -261,9 +293,9 @@ h2 { font-size: clamp(1.875rem, 3.3vw, 2.875rem); letter-spacing: -.052em; line-
   content: counter(steps);
 }
 
-.environment-steps h3 { margin-bottom: 4px; font-size: 1.0625rem; }
-.environment-steps p { color: var(--muted); font-size: .9375rem; }
-.environment-steps a { color: var(--accent); }
+.step-list h3 { margin-bottom: 4px; font-size: 1.0625rem; }
+.step-list p { color: var(--muted); font-size: .9375rem; }
+.step-list a { color: var(--accent); }
 
 .faq-section { padding-block: 56px; background: white; }
 .faq-layout { display: grid; grid-template-columns: .75fr 1.25fr; gap: 38px; }
@@ -342,10 +374,10 @@ h2 { font-size: clamp(1.875rem, 3.3vw, 2.875rem); letter-spacing: -.052em; line-
   .hero { padding-block: 36px 42px; }
   .hero-description { margin-top: 13px; }
   .section-heading { display: grid; gap: 10px; }
-  .services-section, .plans-section, .environment-section, .faq-section { padding-block: 36px; }
+  .services-section, .plans-section, .flow-section, .environment-section, .faq-section { padding-block: 36px; }
   .quick-nav { padding-inline: 16px; }
   .service-card { padding: 20px; }
-  .plan-grid { grid-template-columns: 1fr; gap: 13px; }
+  .plan-grid, .flow-steps { grid-template-columns: 1fr; gap: 13px; }
   .faq-layout { gap: 18px; }
   .contact-section { padding-block: 8px 26px; }
   .contact-card { justify-content: space-between; }
