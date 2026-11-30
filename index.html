@@ -241,15 +241,21 @@
           <div>
             <p class="eyebrow">微信咨询</p>
             <h2 id="contact-title">联系 枫叶代充</h2>
-            <p id="contact-hint" aria-live="polite">复制微信号，在微信里搜索添加，备注你想了解的服务。</p>
+            <p id="contact-hint" aria-live="polite">扫码或复制微信号添加，备注你想了解的服务。</p>
           </div>
           <div class="contact-card">
-            <div>
+            <div class="contact-details">
               <div class="contact-label">微信号</div>
               <strong id="wechat-id">1184712216</strong>
+              <button class="button button-bright" id="copy-wechat" type="button" hidden>复制微信号</button>
               <p id="copy-status" class="copy-status" role="status"></p>
             </div>
-            <button class="button button-bright" id="copy-wechat" type="button" hidden>复制微信号</button>
+            <figure class="contact-qr">
+              <a href="/assets/wechat-qr.jpg" target="_blank" rel="noopener" aria-label="查看原尺寸微信二维码">
+                <img src="/assets/wechat-qr.jpg" alt="枫叶代充微信二维码" width="935" height="680" loading="lazy">
+              </a>
+              <figcaption>微信扫码添加</figcaption>
+            </figure>
           </div>
         </div>
       </section>

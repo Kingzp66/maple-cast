@@ -5,7 +5,7 @@ const copyStatus = document.querySelector("#copy-status");
 
 for (const link of document.querySelectorAll("[data-topic]")) {
   link.addEventListener("click", () => {
-    contactHint.textContent = `复制微信号，添加时备注「${link.dataset.topic}」。`;
+    contactHint.textContent = `扫码或复制微信号，添加时备注「${link.dataset.topic}」。`;
   });
 }
 

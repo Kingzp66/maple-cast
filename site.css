@@ -315,20 +315,33 @@ h2 { font-size: clamp(1.875rem, 3.3vw, 2.8rem); line-height: 1.17; letter-spacin
 .contact-panel h2 { margin-bottom: 8px; }
 .contact-panel p { color: #e5d8c8; }
 .contact-card {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: max-content minmax(0, 216px);
   align-items: center;
-  gap: 9px 18px;
-  padding: 12px 15px 8px;
+  gap: 14px;
+  padding: 13px;
   border: 1px solid var(--dark-line);
   border-radius: 9px;
   background: #342c25;
 }
+.contact-details { display: grid; justify-items: start; gap: 5px; }
+.contact-details .button { margin-top: 5px; }
 .contact-label { color: #e6d8c9; font-size: .875rem; }
 .contact-card strong { font: 750 clamp(1.2rem, 2.2vw, 1.65rem)/1.25 ui-monospace, "Cascadia Mono", Consolas, monospace; user-select: all; }
 .contact-card .copy-status { min-height: 1.4em; font-size: .8125rem; }
 .contact-card .button-bright { background: var(--clay); }
 .contact-card .button-bright:hover { background: var(--clay-dark); }
+.contact-qr { margin: 0; min-width: 0; text-align: center; }
+.contact-qr a { display: block; padding: 7px; border-radius: 7px; background: #fff; }
+.contact-qr img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: 26% center;
+}
+.contact-qr figcaption { margin-top: 5px; color: #e6d8c9; font-size: .875rem; }
 
 .site-footer { padding-block: 22px 27px; border-top: 1px solid var(--line); }
 .footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 14px; }
@@ -355,8 +368,13 @@ h2 { font-size: clamp(1.875rem, 3.3vw, 2.8rem); line-height: 1.17; letter-spacin
   .quick-nav a { gap: 8px; }
   .quick-price { font-size: 1.125rem; }
   .quick-price span { font-size: .8125rem; }
-  .contact-card { justify-content: space-between; }
   .footer-inner { flex-wrap: wrap; }
+}
+
+@media (max-width: 480px) {
+  .contact-card { grid-template-columns: minmax(0, 1fr); justify-items: center; }
+  .contact-details { justify-items: center; text-align: center; }
+  .contact-qr { width: min(100%, 216px); }
 }
 
 @media (prefers-reduced-motion: reduce) {
