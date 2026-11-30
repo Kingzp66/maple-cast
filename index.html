@@ -1,1131 +1,165 @@
 <!doctype html>
-<html lang="en">
+<html lang="zh-CN">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Shop Maple Cast vib lures and fishing tackle. Secure checkout, Canada and U.S. shipping, ships from Toronto, Canada.">
+  <meta name="description" content="比较 Claude Pro、Max 与 Ultra 的套餐、使用额度和计费周期。通过微信咨询 Maple Cast。">
+  <meta name="theme-color" content="#141c35">
   <link rel="canonical" href="https://www.maplecastshop.com/">
-  <meta property="og:title" content="Maple Cast | Vib Lures & Fishing Tackle">
-  <meta property="og:description" content="Shop Maple Cast vib lures with secure checkout and Canada/U.S. shipping.">
-  <meta property="og:image" content="https://www.maplecastshop.com/assets/logo.jpg">
-  <title>Maple Cast | Vib Lures & Fishing Tackle from Canada</title>
-  <style>
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      margin: 0;
-      font-family: Arial, Helvetica, sans-serif;
-      color: #151515;
-      background: #f5f5f1;
-    }
-    a { color: inherit; text-decoration: none; }
-    .notice {
-      padding: 10px 16px;
-      text-align: center;
-      background: #e30613;
-      color: #fff;
-      font-size: 13px;
-      font-weight: 800;
-      text-transform: uppercase;
-    }
-    header {
-      background: #fff;
-      border-bottom: 1px solid #dfdfd7;
-    }
-    .brand-line {
-      max-width: 1180px;
-      margin: 0 auto;
-      padding: 24px 22px 18px;
-      display: grid;
-      justify-items: center;
-      gap: 10px;
-      text-align: center;
-    }
-    .brand-line img {
-      width: 124px;
-      height: 124px;
-      object-fit: contain;
-    }
-    .brand-line h1 {
-      margin: 0;
-      font-size: 34px;
-      line-height: 1;
-      font-style: italic;
-      font-weight: 900;
-      text-transform: uppercase;
-    }
-    .brand-line p {
-      margin: 0;
-      color: #444;
-      font-size: 14px;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: .06em;
-    }
-    nav {
-      border-top: 1px solid #ecece5;
-      display: flex;
-      justify-content: center;
-      gap: 24px;
-      padding: 14px 20px;
-      font-size: 14px;
-      font-weight: 900;
-      text-transform: uppercase;
-      flex-wrap: wrap;
-    }
-    nav a:hover { color: #e30613; }
-    .hero {
-      max-width: 1180px;
-      margin: 18px auto 0;
-      padding: 0 22px;
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 22px;
-      align-items: stretch;
-    }
-    .hero-copy {
-      background: #111;
-      color: #fff;
-      padding: 44px;
-      min-height: 320px;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-    }
-    .eyebrow {
-      color: #f3b338;
-      font-size: 13px;
-      font-weight: 900;
-      letter-spacing: .12em;
-      text-transform: uppercase;
-      margin-bottom: 12px;
-    }
-    .hero-copy h2 {
-      margin: 0;
-      font-size: 42px;
-      line-height: .98;
-      text-transform: uppercase;
-      letter-spacing: 0;
-    }
-    .hero-copy p {
-      margin: 18px 0 26px;
-      font-size: 17px;
-      line-height: 1.55;
-      font-weight: 700;
-      color: #f0f0e8;
-    }
-    .buttons {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
-    .btn {
-      min-height: 46px;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      padding: 0 20px;
-      border: 2px solid #fff;
-      background: #e30613;
-      color: #fff;
-      font-size: 13px;
-      font-weight: 900;
-      text-transform: uppercase;
-    }
-    .btn.light {
-      background: #fff;
-      color: #111;
-    }
-    .hero-image {
-      min-height: 320px;
-      background-image:
-        linear-gradient(180deg, rgba(0,0,0,0), rgba(0,0,0,.28)),
-        url("assets/pike-hunt.jpg");
-      background-size: cover;
-      background-position: center;
-    }
-    .shop-paths {
-      max-width: 1180px;
-      margin: 22px auto 0;
-      padding: 0 22px;
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 18px;
-    }
-    .trust-strip {
-      max-width: 1180px;
-      margin: 18px auto 0;
-      padding: 0 22px;
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 12px;
-    }
-    .trust-item {
-      background: #fff;
-      border: 1px solid #dcdcd4;
-      padding: 14px;
-      font-size: 13px;
-      font-weight: 900;
-      text-transform: uppercase;
-    }
-    .trust-item span {
-      display: block;
-      margin-top: 4px;
-      color: #555;
-      font-size: 12px;
-      font-weight: 800;
-      text-transform: none;
-    }
-    .path {
-      min-height: 210px;
-      padding: 22px;
-      display: flex;
-      flex-direction: column;
-      justify-content: end;
-      background: #fff;
-      border: 1px solid #dcdcd4;
-      position: relative;
-      overflow: hidden;
-    }
-    .path::before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      opacity: .2;
-      background-size: cover;
-      background-position: center;
-    }
-    .path:nth-child(1)::before { background-image: url("assets/vib-pink-small.jpg"); }
-    .path:nth-child(2)::before { background-image: url("assets/vib-red-small.jpg"); }
-    .path:nth-child(3)::before { background-image: url("assets/vib-black-red-small.jpg"); }
-    .path h3,
-    .path p,
-    .path span {
-      position: relative;
-      z-index: 1;
-    }
-    .path h3 {
-      margin: 0;
-      font-size: 23px;
-      line-height: 1;
-      text-transform: uppercase;
-    }
-    .path p {
-      margin: 9px 0 14px;
-      max-width: 280px;
-      color: #444;
-      line-height: 1.42;
-      font-weight: 700;
-    }
-    .path span {
-      color: #e30613;
-      font-size: 13px;
-      font-weight: 900;
-      text-transform: uppercase;
-    }
-    .section {
-      max-width: 1180px;
-      margin: 42px auto 0;
-      padding: 0 22px;
-    }
-    .section-head {
-      display: flex;
-      align-items: end;
-      justify-content: space-between;
-      gap: 18px;
-      margin-bottom: 18px;
-      border-bottom: 3px solid #111;
-      padding-bottom: 12px;
-    }
-    .section-head h2 {
-      margin: 0;
-      font-size: 32px;
-      line-height: 1;
-      text-transform: uppercase;
-    }
-    .section-head a {
-      color: #e30613;
-      font-size: 13px;
-      font-weight: 900;
-      text-transform: uppercase;
-    }
-    .products {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 18px;
-    }
-    .product {
-      background: #fff;
-      border: 1px solid #dcdcd4;
-    }
-    .product-image {
-      min-height: 185px;
-      background-image: url("assets/vib-pink-small.jpg");
-      background-size: contain;
-      background-repeat: no-repeat;
-      background-color: #f6f6f1;
-      background-position: center;
-    }
-    .product:nth-child(2) .product-image {
-      background-image: url("assets/vib-red-small.jpg");
-      background-size: contain;
-      background-repeat: no-repeat;
-      background-color: #f6f6f1;
-      background-position: center;
-    }
-    .product:nth-child(3) .product-image {
-      background-image: url("assets/vib-black-red-small.jpg");
-      background-size: contain;
-      background-repeat: no-repeat;
-      background-color: #f6f6f1;
-      background-position: center;
-    }
-    .product-body { padding: 14px; }
-    .product strong {
-      display: block;
-      min-height: 38px;
-      font-size: 14px;
-      line-height: 1.35;
-      text-transform: uppercase;
-    }
-    .price {
-      margin: 8px 0 6px;
-      color: #e30613;
-      font-size: 17px;
-      font-weight: 900;
-    }
-    .product-meta {
-      margin: 0 0 12px;
-      color: #555;
-      font-size: 12px;
-      font-weight: 800;
-      line-height: 1.35;
-    }
-    .variant-row {
-      display: grid;
-      grid-template-columns: auto 1fr;
-      gap: 10px;
-      align-items: center;
-      margin: 0 0 10px;
-      font-size: 12px;
-      font-weight: 900;
-      text-transform: uppercase;
-    }
-    .variant-row select {
-      width: 100%;
-      height: 38px;
-      border: 1px solid #cfcfc8;
-      background: #fff;
-      padding: 0 10px;
-      font-size: 13px;
-      font-weight: 900;
-    }
-    .quick {
-      height: 38px;
-      display: grid;
-      place-items: center;
-      background: #111;
-      color: #fff;
-      font-size: 12px;
-      font-weight: 900;
-      text-transform: uppercase;
-    }
-    .pay-actions { display: grid; }
-    .quantity-row {
-      display: grid;
-      grid-template-columns: auto 1fr;
-      gap: 10px;
-      align-items: center;
-      margin: 0 0 10px;
-      font-size: 12px;
-      font-weight: 900;
-      text-transform: uppercase;
-    }
-    .quantity-row input {
-      width: 100%;
-      height: 38px;
-      border: 1px solid #cfcfc8;
-      padding: 0 10px;
-      font-size: 14px;
-      font-weight: 900;
-    }
-    .add-cart {
-      width: 100%;
-      height: 38px;
-      border: 0;
-      cursor: pointer;
-      background: #e30613;
-      color: #fff;
-      font-size: 12px;
-      font-weight: 900;
-      text-transform: uppercase;
-    }
-    .cart-panel {
-      max-width: 1180px;
-      margin: 24px auto 0;
-      padding: 0 22px;
-    }
-    .cart-box {
-      display: grid;
-      grid-template-columns: 1fr auto;
-      gap: 18px;
-      align-items: center;
-      background: #111;
-      color: #fff;
-      padding: 18px;
-      border: 1px solid #111;
-    }
-    .cart-box h3 {
-      margin: 0 0 8px;
-      font-size: 18px;
-      text-transform: uppercase;
-    }
-    .cart-items {
-      margin: 0;
-      padding: 0;
-      list-style: none;
-      color: #f0f0e8;
-      font-size: 13px;
-      font-weight: 800;
-      line-height: 1.6;
-    }
-    .cart-empty { color: #cfcfc8; }
-    .cart-line {
-      display: grid;
-      grid-template-columns: 1fr auto;
-      gap: 12px;
-      align-items: center;
-      padding: 8px 0;
-      border-bottom: 1px solid rgba(255,255,255,.14);
-    }
-    .cart-line:last-child { border-bottom: 0; }
-    .cart-line strong {
-      display: block;
-      color: #fff;
-      font-size: 13px;
-      line-height: 1.35;
-    }
-    .cart-line span {
-      display: block;
-      color: #d9d9d0;
-      font-size: 12px;
-      line-height: 1.45;
-    }
-    .cart-adjust {
-      display: grid;
-      grid-template-columns: 30px 32px 30px;
-      gap: 4px;
-      align-items: center;
-      justify-items: center;
-    }
-    .cart-adjust button,
-    .remove-item {
-      min-height: 30px;
-      border: 1px solid rgba(255,255,255,.35);
-      background: transparent;
-      color: #fff;
-      cursor: pointer;
-      font-weight: 900;
-    }
-    .cart-adjust button { width: 30px; }
-    .remove-item {
-      grid-column: 1 / -1;
-      width: 100%;
-      color: #f3b338;
-      font-size: 11px;
-      text-transform: uppercase;
-    }
-    .cart-actions {
-      min-width: 240px;
-      display: grid;
-      gap: 10px;
-    }
-    .cart-total {
-      text-align: right;
-      font-size: 22px;
-      font-weight: 900;
-      color: #f3b338;
-    }
-    .shipping-row {
-      display: grid;
-      grid-template-columns: auto 1fr;
-      gap: 10px;
-      align-items: center;
-      color: #fff;
-      font-size: 12px;
-      font-weight: 900;
-      text-transform: uppercase;
-    }
-    .shipping-row select {
-      height: 38px;
-      border: 0;
-      background: #fff;
-      color: #111;
-      padding: 0 10px;
-      font-weight: 900;
-    }
-    .cart-summary {
-      display: grid;
-      gap: 4px;
-      color: #e7e7df;
-      font-size: 12px;
-      font-weight: 800;
-    }
-    .cart-summary div {
-      display: flex;
-      justify-content: space-between;
-      gap: 16px;
-    }
-    .checkout {
-      height: 44px;
-      border: 0;
-      border-radius: 4px;
-      cursor: pointer;
-      background: #fff;
-      color: #111;
-      box-shadow: inset 0 0 0 1px #d6d6d6;
-      display: grid;
-      grid-template-columns: 86px 1fr;
-      align-items: stretch;
-      overflow: hidden;
-      padding: 0;
-      font-size: 12px;
-      font-weight: 900;
-      text-transform: uppercase;
-    }
-    .checkout-brand {
-      display: grid;
-      place-items: center;
-      background: #635bff;
-      color: #fff;
-      font-size: 15px;
-      letter-spacing: 0;
-      text-transform: none;
-    }
-    .checkout-label {
-      display: grid;
-      place-items: center;
-      padding: 0 12px;
-    }
-    .payment-trust {
-      margin: -2px 0 0;
-      color: #d9d9d0;
-      font-size: 12px;
-      font-weight: 800;
-      text-align: right;
-    }
-    .paypal-checkout {
-      min-height: 44px;
-      background: #fff;
-    }
-    .checkout:disabled,
-    .add-cart:disabled {
-      cursor: not-allowed;
-      opacity: .58;
-    }
-    .cart-note {
-      margin: 0;
-      text-align: right;
-      color: #d9d9d0;
-      font-size: 12px;
-      font-weight: 800;
-    }
-    .cart-message {
-      min-height: 18px;
-      margin: 8px 0 0;
-      color: #e30613;
-      font-size: 13px;
-      font-weight: 900;
-    }
-    .story {
-      display: grid;
-      grid-template-columns: .85fr 1.15fr;
-      gap: 24px;
-      align-items: center;
-      background: #fff;
-      border: 1px solid #dcdcd4;
-      padding: 24px;
-    }
-    .story img {
-      width: 100%;
-      display: block;
-      border: 1px solid #e5e5de;
-    }
-    .story h2 {
-      margin: 0 0 12px;
-      font-size: 34px;
-      line-height: 1;
-      text-transform: uppercase;
-    }
-    .story p {
-      margin: 0 0 18px;
-      color: #333;
-      line-height: 1.6;
-      font-weight: 700;
-    }
-    .faq {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 14px;
-    }
-    details {
-      background: #fff;
-      border: 1px solid #dcdcd4;
-      padding: 16px 18px;
-    }
-    summary {
-      cursor: pointer;
-      font-weight: 900;
-      text-transform: uppercase;
-      font-size: 14px;
-    }
-    details p {
-      margin: 12px 0 0;
-      color: #444;
-      line-height: 1.55;
-      font-weight: 700;
-    }
-    footer {
-      margin-top: 48px;
-      padding: 26px 22px;
-      background: #111;
-      color: #fff;
-      text-align: center;
-      font-size: 13px;
-      font-weight: 800;
-      text-transform: uppercase;
-    }
-    .footer-links {
-      margin-top: 10px;
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 14px;
-      color: #f3b338;
-      font-size: 12px;
-    }
-    .social-links {
-      margin-top: 16px;
-      display: grid;
-      justify-items: center;
-      gap: 8px;
-    }
-    .social-links strong {
-      color: #fff;
-      font-size: 13px;
-      letter-spacing: .06em;
-    }
-    .social-list {
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 10px;
-    }
-    .social-button {
-      width: 44px;
-      height: 44px;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      border: 1px solid rgba(255,255,255,.32);
-      border-radius: 50%;
-      color: #fff;
-      transition: transform .16s ease, border-color .16s ease, box-shadow .16s ease;
-    }
-    .social-button svg {
-      width: 22px;
-      height: 22px;
-      fill: currentColor;
-      display: block;
-    }
-    .social-button:hover {
-      transform: translateY(-2px);
-      border-color: rgba(255,255,255,.72);
-      box-shadow: 0 10px 24px rgba(0,0,0,.26);
-    }
-    .social-button.facebook { background: #1877f2; }
-    .social-button.youtube { background: #ff0033; }
-    .social-button.instagram {
-      background: radial-gradient(circle at 30% 105%, #fdf497 0 18%, #fd5949 42%, #d6249f 62%, #285aeb 100%);
-    }
-    .social-button.tiktok {
-      background: #050505;
-      color: #fff;
-    }
-    @media (max-width: 980px) {
-      .shop-paths,
-      .trust-strip,
-      .products { grid-template-columns: repeat(2, 1fr); }
-    }
-    @media (max-width: 900px) {
-      .hero,
-      .story,
-      .faq { grid-template-columns: 1fr; }
-      .hero-copy,
-      .hero-image { min-height: 300px; }
-      .cart-box { grid-template-columns: 1fr; }
-      .cart-total,
-      .cart-note,
-      .payment-trust { text-align: left; }
-      .cart-actions { min-width: 0; }
-    }
-    @media (max-width: 560px) {
-      .brand-line img { width: 96px; height: 96px; }
-      .brand-line h1 { font-size: 26px; }
-      nav { gap: 16px; font-size: 12px; }
-      .hero-copy { padding: 30px 24px; }
-      .hero-copy h2 { font-size: 34px; }
-      .shop-paths,
-      .trust-strip,
-      .products { grid-template-columns: 1fr; }
-      .section-head { align-items: start; flex-direction: column; }
-    }
-  </style>
+  <link rel="stylesheet" href="/site.css">
+  <script src="/site.js" defer></script>
+  <title>Claude 会员咨询｜Maple Cast</title>
 </head>
 <body>
-  <div class="notice">Free shipping over CA$100 | Ships from Toronto, Canada | Secure checkout</div>
-  <header>
-    <div class="brand-line">
-      <img src="assets/logo.jpg" alt="Maple Cast logo">
-      <h1>Maple Cast</h1>
-      <p>Fishing tackle built for anglers, made to perform</p>
-    </div>
-    <nav aria-label="Primary navigation">
-      <a href="#shop">Shop</a>
-      <a href="#shipping">Shipping</a>
-      <a href="#faq">FAQ</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
-  <section class="hero">
-    <div class="hero-copy">
-      <div class="eyebrow">New season tackle</div>
-      <h2>Pick the right lure faster</h2>
-      <p>Shop a focused Maple Cast vib lure lineup with secure checkout, clear shipping, and fast order details.</p>
-      <div class="buttons">
-        <a class="btn" href="#shop">Shop Vib Lures</a>
-        <a class="btn light" href="#shipping">View Shipping</a>
-      </div>
-    </div>
-    <div class="hero-image" aria-label="Fishing new arrivals banner"></div>
-  </section>
-  <section class="trust-strip" aria-label="Store promises">
-    <div class="trust-item">Ships from Toronto<span>Canada and U.S. checkout supported</span></div>
-    <div class="trust-item">Secure checkout<span>Credit card via Stripe or PayPal</span></div>
-    <div class="trust-item">Free shipping over CA$100<span>Rates shown before payment</span></div>
-  </section>
-  <section class="shop-paths" aria-label="Featured lure styles">
-    <article class="path" id="hot-pink-gold">
-      <h3>Hot Pink Gold</h3>
-      <p>Bright vib lure profile for flash, vibration, and fast search presentations.</p>
-      <span>Shop hot pink gold</span>
-    </article>
-    <article class="path" id="vib-lures">
-      <h3>Red Pearl Blade</h3>
-      <p>Red vibration bait for active fish, reaction bites, and confident coverage.</p>
-      <span>Shop red pearl blade</span>
-    </article>
-    <article class="path" id="black-pink-blade">
-      <h3>Black Pink Blade</h3>
-      <p>High-contrast vib lure built for visibility, vibration, and aggressive strikes.</p>
-      <span>Shop black pink blade</span>
-    </article>
-  </section>
-  <section class="section" id="shop">
-    <div class="section-head">
-      <h2>Featured Products</h2>
-      <a href="#shipping">View cart</a>
-    </div>
-    <div class="products">
-      <article class="product">
-        <div class="product-image"></div>
-        <div class="product-body">
-          <strong>Hot Pink Gold Vib Lure</strong>
-          <div class="price">CA$3.99</div>
-          <p class="product-meta">Bright blade bait for flash, vibration, and fast search presentations.</p>
-          <label class="variant-row">Weight
-            <select data-variant-for="hot-pink-gold">
-              <option value="7g-025oz">7g / 0.25oz</option>
-            </select>
-          </label>
-          <label class="quantity-row">Qty <input class="quantity-input" type="number" min="1" max="99" value="1" inputmode="numeric" data-quantity-for="hot-pink-gold"></label>
-          <div class="pay-actions"><button class="add-cart" type="button" data-product-id="hot-pink-gold">Add to cart</button></div>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <div class="top" id="top">
+    <header class="shell header">
+      <a class="brand" href="#top" aria-label="Maple Cast 首页">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        Maple Cast
+      </a>
+      <nav aria-label="主导航">
+        <a href="#plans">会员套餐</a>
+        <a href="#faq">常见问题</a>
+        <a class="nav-contact" href="#contact">微信咨询</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="shell hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Claude 会员咨询</p>
+          <h1 id="hero-title">选适合你的<br>Claude 套餐</h1>
+          <p class="hero-description">从日常写作到长时间跑 Claude Code，比较 Pro、Max 和 Ultra 的价格与使用额度。</p>
+          <a class="button button-bright" href="#plans">查看套餐</a>
         </div>
-      </article>
-      <article class="product">
-        <div class="product-image"></div>
-        <div class="product-body">
-          <strong>Red Pearl Blade Vib Lure</strong>
-          <div class="price">CA$4.99</div>
-          <p class="product-meta">Red vibration bait for reaction bites and confident coverage.</p>
-          <label class="variant-row">Weight
-            <select data-variant-for="red-pearl-blade">
-              <option value="10g-035oz">10g / 0.35oz</option>
-            </select>
-          </label>
-          <label class="quantity-row">Qty <input class="quantity-input" type="number" min="1" max="99" value="1" inputmode="numeric" data-quantity-for="red-pearl-blade"></label>
-          <div class="pay-actions"><button class="add-cart" type="button" data-product-id="red-pearl-blade">Add to cart</button></div>
+        <div class="usage-panel">
+          <div class="usage-heading">
+            <span>每周用量对比</span>
+            <span class="usage-caption">以 Pro 为基准</span>
+          </div>
+          <div class="usage-rows">
+            <div class="usage-row">
+              <span>Pro</span><span class="track" aria-hidden="true"><span class="fill fill-pro"></span></span><b>1×</b>
+            </div>
+            <div class="usage-row">
+              <span>Max</span><span class="track" aria-hidden="true"><span class="fill fill-max"></span></span><b>5×</b>
+            </div>
+            <div class="usage-row">
+              <span>Ultra</span><span class="track" aria-hidden="true"><span class="fill fill-ultra"></span></span><b>10×</b>
+            </div>
+          </div>
+          <p>实际用量取决于模型、对话长度及任务规模。</p>
         </div>
-      </article>
-      <article class="product">
-        <div class="product-image"></div>
-        <div class="product-body">
-          <strong>Black Pink Blade Vib Lure</strong>
-          <div class="price">CA$3.99</div>
-          <p class="product-meta">High-contrast vib lure built for visibility and aggressive strikes.</p>
-          <label class="variant-row">Weight
-            <select data-variant-for="black-pink-blade">
-              <option value="7g-025oz">7g / 0.25oz</option>
-            </select>
-          </label>
-          <label class="quantity-row">Qty <input class="quantity-input" type="number" min="1" max="99" value="1" inputmode="numeric" data-quantity-for="black-pink-blade"></label>
-          <div class="pay-actions"><button class="add-cart" type="button" data-product-id="black-pink-blade">Add to cart</button></div>
-        </div>
-      </article>
-    </div>
-  </section>
-  <section class="cart-panel" id="shipping" aria-label="Shopping cart">
-    <div class="cart-box">
-      <div>
-        <h3>Shopping Cart</h3>
-        <ul class="cart-items" id="cartItems">
-          <li class="cart-empty">Cart is empty. Add vib lures above.</li>
-        </ul>
-        <p class="cart-message" id="cartMessage" role="status"></p>
-      </div>
-      <div class="cart-actions">
-        <label class="shipping-row">Ship to
-          <select id="shippingCountry">
-            <option value="CA">Canada</option>
-            <option value="US">United States</option>
-          </select>
-        </label>
-        <div class="cart-summary">
-          <div><span>Subtotal</span><span id="cartSubtotal">CA$0.00</span></div>
-          <div><span>Shipping</span><span id="cartShipping">CA$0.00</span></div>
-        </div>
-        <div class="cart-total" id="cartTotal">CA$0.00</div>
-        <button class="checkout" id="checkoutButton" type="button" disabled>
-          <span class="checkout-brand">Stripe</span>
-          <span class="checkout-label">Credit / Debit Card</span>
-        </button>
-        <p class="payment-trust">Secure checkout. Full shipping address collected at payment.</p>
-        <div class="paypal-checkout" id="paypalButtonContainer"></div>
-        <p class="cart-note">Free shipping over CA$100. Under CA$100: Canada CA$9.99, U.S. CA$14.99.</p>
-      </div>
-    </div>
-  </section>
-  <section class="section" id="about">
-    <div class="story">
-      <img src="assets/wrap.jpg" alt="Maple Cast packaging">
-      <div>
-        <div class="eyebrow">Quality, performance, reliability</div>
-        <h2>Brand trust without slowing the sale</h2>
-        <p>Maple Cast presents a clean buying path while still showing the packaging, logo, and product feel customers need to trust the brand.</p>
-        <div class="buttons">
-          <a class="btn" href="#about">About Maple Cast</a>
-          <a class="btn light" href="#contact">Contact Wholesale</a>
-        </div>
-      </div>
-    </div>
-  </section>
-  <section class="section" id="faq">
-    <div class="section-head">
-      <h2>Quick Questions</h2>
-      <a href="#contact">Contact us</a>
-    </div>
-    <div class="faq">
-      <details open>
-        <summary>Which lure should I start with?</summary>
-        <p>Start with jig and vib. Jig is a reliable first choice for control and bottom contact; vib is great when you want flash, vibration, and faster searching.</p>
-      </details>
-      <details>
-        <summary>Do you sell accessories?</summary>
-        <p>Yes. Accessories can include terminal tackle, boxes, hooks, snaps, and other support gear for lure fishing.</p>
-      </details>
-      <details>
-        <summary>Where do products ship from?</summary>
-        <p>Products ship from Toronto, Canada.</p>
-      </details>
-      <details>
-        <summary>Can I shop by species?</summary>
-        <p>Yes. The homepage can route shoppers by target species, such as bass, pike, trout, crappie, and panfish.</p>
-      </details>
-    </div>
-  </section>
-  <footer id="contact">
-    Maple Cast Fishing Tackle | Ships from Toronto, Canada | <a href="mailto:maplecastshop@gmail.com">maplecastshop@gmail.com</a>
-    <div class="social-links" aria-label="Maple Cast social media">
-      <strong>Follow Maple Cast</strong>
-      <div class="social-list">
-        <a class="social-button facebook" href="https://www.facebook.com/profile.php?id=61590931259116" target="_blank" rel="noopener" aria-label="Follow Maple Cast on Facebook" title="Facebook">
-          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-            <path d="M14.5 8.1V6.8c0-.6.4-.8.8-.8h2.1V2.2L14.5 2c-3.2 0-5 1.9-5 5.3v.8H6.4v4.2h3.1V22h4.4v-9.7h3.2l.5-4.2h-3.1Z"/>
-          </svg>
-        </a>
-        <a class="social-button youtube" href="https://www.youtube.com/channel/UCnjq52eG7qzNP3q93ayVaNg" target="_blank" rel="noopener" aria-label="Watch Maple Cast on YouTube" title="YouTube">
-          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-            <path d="M21.6 7.2a3 3 0 0 0-2.1-2.1C17.6 4.6 12 4.6 12 4.6s-5.6 0-7.5.5a3 3 0 0 0-2.1 2.1C2 9.1 2 12 2 12s0 2.9.4 4.8a3 3 0 0 0 2.1 2.1c1.9.5 7.5.5 7.5.5s5.6 0 7.5-.5a3 3 0 0 0 2.1-2.1c.4-1.9.4-4.8.4-4.8s0-2.9-.4-4.8ZM10 15.6V8.4l6 3.6-6 3.6Z"/>
-          </svg>
-        </a>
-        <a class="social-button instagram" href="https://www.instagram.com/maplecastshop/" target="_blank" rel="noopener" aria-label="Follow Maple Cast on Instagram" title="Instagram">
-          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-            <path d="M7.6 2h8.8A5.6 5.6 0 0 1 22 7.6v8.8a5.6 5.6 0 0 1-5.6 5.6H7.6A5.6 5.6 0 0 1 2 16.4V7.6A5.6 5.6 0 0 1 7.6 2Zm0 2A3.6 3.6 0 0 0 4 7.6v8.8A3.6 3.6 0 0 0 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6A3.6 3.6 0 0 0 16.4 4H7.6Zm4.4 3.3A4.7 4.7 0 1 1 12 16.7a4.7 4.7 0 0 1 0-9.4Zm0 2A2.7 2.7 0 1 0 12 14.7a2.7 2.7 0 0 0 0-5.4Zm5-2.2a1.1 1.1 0 1 1-1.1 1.1A1.1 1.1 0 0 1 17 7.1Z"/>
-          </svg>
-        </a>
-        <a class="social-button tiktok" href="https://www.tiktok.com/@maple.cast" target="_blank" rel="noopener" aria-label="Follow Maple Cast on TikTok" title="TikTok">
-          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-            <path d="M16.6 2c.3 2.5 1.7 4 4.1 4.2v4.1a7.7 7.7 0 0 1-4.1-1.2v6.4A6.5 6.5 0 1 1 10.1 9v4.2a2.4 2.4 0 1 0 2.4 2.4V2h4.1Z"/>
-          </svg>
-        </a>
-      </div>
-    </div>
-    <div class="footer-links">
-      <a href="#shipping">Shipping Policy</a>
-      <a href="#faq">Refund Policy</a>
-      <a href="https://www.maplecastshop.com/privacy">Privacy Policy</a>
-      <a href="https://www.maplecastshop.com/terms">Terms</a>
-    </div>
-  </footer>
-  <script>
-    const products = {
-      "hot-pink-gold": {
-        name: "Hot Pink Gold Vib Lure",
-        price: 399,
-        variants: [{ id: "7g-025oz", label: "7g / 0.25oz" }]
-      },
-      "red-pearl-blade": {
-        name: "Red Pearl Blade Vib Lure",
-        price: 499,
-        variants: [{ id: "10g-035oz", label: "10g / 0.35oz" }]
-      },
-      "black-pink-blade": {
-        name: "Black Pink Blade Vib Lure",
-        price: 399,
-        variants: [{ id: "7g-025oz", label: "7g / 0.25oz" }]
-      }
-    };
-    const cart = new Map();
-    const freeShippingThreshold = 10000;
-    const shippingRates = {
-      CA: 999,
-      US: 1499
-    };
-    const cartItems = document.getElementById("cartItems");
-    const cartSubtotal = document.getElementById("cartSubtotal");
-    const cartShipping = document.getElementById("cartShipping");
-    const cartTotal = document.getElementById("cartTotal");
-    const cartMessage = document.getElementById("cartMessage");
-    const checkoutButton = document.getElementById("checkoutButton");
-    const shippingCountry = document.getElementById("shippingCountry");
-    const paypalButtonContainer = document.getElementById("paypalButtonContainer");
+      </section>
 
-    function formatPrice(cents) {
-      return new Intl.NumberFormat("en-CA", {
-        style: "currency",
-        currency: "CAD",
-        currencyDisplay: "narrowSymbol"
-      }).format(cents / 100).replace("$", "CA$");
-    }
-
-    function getCartItems() {
-      return Array.from(cart, ([key, quantity]) => {
-        const [id, variantId] = key.split("::");
-        return { id, variantId, quantity };
-      });
-    }
-
-    function calculateShipping(subtotal) {
-      if (cart.size === 0 || subtotal >= freeShippingThreshold) {
-        return 0;
-      }
-      return shippingRates[shippingCountry.value] || shippingRates.CA;
-    }
-
-    function getVariant(id) {
-      const product = products[id];
-      const select = document.querySelector(`[data-variant-for="${id}"]`);
-      const variantId = select?.value || product.variants[0].id;
-      return product.variants.find((variant) => variant.id === variantId) || product.variants[0];
-    }
-
-    function getQuantity(id) {
-      const input = document.querySelector(`[data-quantity-for="${id}"]`);
-      const quantity = Number(input?.value || 1);
-      if (!Number.isInteger(quantity) || quantity < 1) {
-        return 1;
-      }
-      return Math.min(quantity, 99);
-    }
-
-    function renderCart() {
-      cartItems.innerHTML = "";
-      let subtotal = 0;
-      if (cart.size === 0) {
-        const item = document.createElement("li");
-        item.className = "cart-empty";
-        item.textContent = "Cart is empty. Add vib lures above.";
-        cartItems.appendChild(item);
-        checkoutButton.disabled = true;
-      } else {
-        cart.forEach((quantity, key) => {
-          const [id, variantId] = key.split("::");
-          const product = products[id];
-          const variant = product.variants.find((option) => option.id === variantId) || product.variants[0];
-          subtotal += product.price * quantity;
-          const item = document.createElement("li");
-          item.className = "cart-line";
-          item.innerHTML = `
+      <section id="plans" class="content-section plans-section" aria-labelledby="plans-title">
+        <div class="shell">
+          <div class="section-heading">
             <div>
-              <strong>${product.name}</strong>
-              <span>${variant.label} x ${quantity} - ${formatPrice(product.price * quantity)}</span>
+              <p class="eyebrow">套餐与价格</p>
+              <h2 id="plans-title">比较 Claude 个人会员</h2>
             </div>
-            <div class="cart-adjust" aria-label="Adjust ${product.name}">
-              <button type="button" data-cart-action="decrease" data-cart-key="${key}" aria-label="Decrease ${product.name}">-</button>
-              <span>${quantity}</span>
-              <button type="button" data-cart-action="increase" data-cart-key="${key}" aria-label="Increase ${product.name}">+</button>
-              <button class="remove-item" type="button" data-cart-action="remove" data-cart-key="${key}">Remove</button>
+            <p>以下为 Claude 官方公开美元价格，未含税。实际费用以官方结算页面为准。</p>
+          </div>
+
+          <div class="plan-grid">
+            <article class="plan">
+              <h3>Claude Pro</h3>
+              <p class="plan-scenario">日常写作、学习与轻量编程</p>
+              <p class="price"><strong>$20</strong><span> / 月</span></p>
+              <p class="billing">年付 $200 可选</p>
+              <ul>
+                <li>用量高于免费版</li>
+                <li>包含 Claude Code</li>
+                <li>用 Projects 管理对话和资料</li>
+              </ul>
+              <a class="button button-outline" href="#contact" data-plan="Claude Pro" aria-label="微信咨询 Claude Pro">微信咨询</a>
+            </article>
+            <article class="plan plan-featured">
+              <h3>Claude Max</h3>
+              <p class="plan-scenario">全天使用、持续开发与长文档处理</p>
+              <p class="price"><strong>$100</strong><span> / 月</span></p>
+              <p class="billing">按月计费</p>
+              <ul>
+                <li>每 5 小时及每周用量均为 Pro 的 5 倍</li>
+                <li>高峰期优先使用</li>
+                <li>每月 $100 的 Claude 平台 API 额度</li>
+              </ul>
+              <a class="button button-dark" href="#contact" data-plan="Claude Max" aria-label="微信咨询 Claude Max">微信咨询</a>
+            </article>
+            <article class="plan">
+              <h3>Claude Ultra</h3>
+              <p class="plan-scenario">大型代码库与连续的长任务</p>
+              <p class="price"><strong>$200</strong><span> / 月</span></p>
+              <p class="billing">按月计费</p>
+              <ul>
+                <li>每周用量为 Pro 的 10 倍</li>
+                <li>已验证账号免 5 小时用量限制</li>
+                <li>每月 $200 的 Claude 平台 API 额度</li>
+              </ul>
+              <a class="button button-outline" href="#contact" data-plan="Claude Ultra" aria-label="微信咨询 Claude Ultra">微信咨询</a>
+            </article>
+          </div>
+          <p class="source-note">用量、API 额度及其使用条件见 <a href="https://claude.com/pricing">Claude 官方定价说明</a>。</p>
+        </div>
+      </section>
+
+      <section id="faq" class="content-section faq-section" aria-labelledby="faq-title">
+        <div class="shell faq-layout">
+          <div>
+            <p class="eyebrow">订阅前须知</p>
+            <h2 id="faq-title">常见问题</h2>
+          </div>
+          <div class="faq-list">
+            <details>
+              <summary>三个套餐都可以使用 Claude Code 吗？</summary>
+              <p>可以。根据 Claude 官方说明，Pro、Max 和 Ultra 都包含 Claude Code。终端和 Claude 网页、桌面、手机端共享套餐用量。</p>
+            </details>
+            <details>
+              <summary>还在免费版，应该从哪个套餐开始？</summary>
+              <p>如果主要是写作、整理资料和偶尔编程，可以先看 Pro。经常需要全天跑 Claude Code 或频繁触及用量上限，再比较 Max 的用量与价格。</p>
+            </details>
+            <details>
+              <summary>订阅是否会自动续费？</summary>
+              <p>Claude 订阅通常按所选周期自动续费。你可以在原订阅渠道管理或取消续费。具体操作请查看 <a href="https://support.claude.com/en/articles/8325618-paid-plan-billing-faqs">Claude 官方账单帮助</a>。</p>
+            </details>
+            <details>
+              <summary>添加微信后需要提供什么信息？</summary>
+              <p>说明你感兴趣的套餐或主要用途即可。请勿发送 Claude 密码、验证码或付款资料。</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="content-section contact-section" aria-labelledby="contact-title">
+        <div class="shell contact-panel">
+          <div>
+            <p class="eyebrow">微信咨询</p>
+            <h2 id="contact-title">联系 Maple Cast</h2>
+            <p id="contact-hint">添加微信，告诉我们你想了解的套餐。</p>
+          </div>
+          <div class="contact-card">
+            <div>
+              <div class="contact-label">微信号</div>
+              <strong id="wechat-id">1184712216</strong>
+              <p id="copy-status" class="copy-status" role="status"></p>
             </div>
-          `;
-          cartItems.appendChild(item);
-        });
-        checkoutButton.disabled = false;
-      }
-      const shipping = calculateShipping(subtotal);
-      cartSubtotal.textContent = formatPrice(subtotal);
-      cartShipping.textContent = shipping === 0 && subtotal >= freeShippingThreshold ? "Free" : formatPrice(shipping);
-      cartTotal.textContent = formatPrice(subtotal + shipping);
-    }
+            <button class="button button-bright" id="copy-wechat" type="button" hidden>复制微信号</button>
+          </div>
+        </div>
+      </section>
+    </main>
 
-    document.querySelectorAll(".add-cart").forEach((button) => {
-      button.addEventListener("click", () => {
-        const id = button.dataset.productId;
-        const quantity = getQuantity(id);
-        const variant = getVariant(id);
-        const key = `${id}::${variant.id}`;
-        cart.set(key, (cart.get(key) || 0) + quantity);
-        cartMessage.textContent = `${quantity} x ${products[id].name} (${variant.label}) added to cart.`;
-        renderCart();
-      });
-    });
-
-    cartItems.addEventListener("click", (event) => {
-      const button = event.target.closest("[data-cart-action]");
-      if (!button) return;
-
-      const key = button.dataset.cartKey;
-      const action = button.dataset.cartAction;
-      const current = cart.get(key) || 0;
-
-      if (action === "increase") {
-        cart.set(key, Math.min(current + 1, 99));
-      }
-      if (action === "decrease") {
-        if (current <= 1) {
-          cart.delete(key);
-        } else {
-          cart.set(key, current - 1);
-        }
-      }
-      if (action === "remove") {
-        cart.delete(key);
-      }
-
-      cartMessage.textContent = cart.size === 0 ? "Cart is empty." : "Cart updated.";
-      renderCart();
-    });
-
-    checkoutButton.addEventListener("click", async () => {
-      if (cart.size === 0) return;
-        checkoutButton.disabled = true;
-      checkoutButton.innerHTML = '<span class="checkout-brand">Stripe</span><span class="checkout-label">Opening...</span>';
-      cartMessage.textContent = "";
-      const items = getCartItems();
-      try {
-        const response = await fetch("/api/create-checkout-session", {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ items, shippingCountry: shippingCountry.value })
-        });
-        const data = await response.json();
-        if (!response.ok || !data.url) {
-          throw new Error(data.error || "Checkout is unavailable.");
-        }
-        window.location.href = data.url;
-      } catch (error) {
-        cartMessage.textContent = error.message;
-        checkoutButton.disabled = false;
-        checkoutButton.innerHTML = '<span class="checkout-brand">Stripe</span><span class="checkout-label">Credit / Debit Card</span>';
-      }
-    });
-
-    async function loadPayPalCheckout() {
-      try {
-        const response = await fetch("/api/paypal-client-id");
-        const data = await response.json();
-        if (!response.ok || !data.clientId) {
-          throw new Error(data.error || "PayPal is not configured yet.");
-        }
-        const script = document.createElement("script");
-        script.src = `https://www.paypal.com/sdk/js?client-id=${encodeURIComponent(data.clientId)}&currency=CAD&intent=capture`;
-        script.onload = renderPayPalButton;
-        script.onerror = () => {
-          cartMessage.textContent = "PayPal checkout could not load.";
-        };
-        document.head.appendChild(script);
-      } catch (error) {
-        paypalButtonContainer.textContent = "PayPal checkout unavailable";
-      }
-    }
-
-    function renderPayPalButton() {
-      if (!window.paypal) return;
-      window.paypal.Buttons({
-        style: {
-          layout: "vertical",
-          color: "gold",
-          shape: "rect",
-          label: "paypal"
-        },
-        createOrder: async () => {
-          if (cart.size === 0) {
-            throw new Error("Cart is empty.");
-          }
-          cartMessage.textContent = "";
-          const response = await fetch("/api/create-paypal-order", {
-            method: "POST",
-            headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({ items: getCartItems(), shippingCountry: shippingCountry.value })
-          });
-          const data = await response.json();
-          if (!response.ok || !data.id) {
-            throw new Error(data.error || "PayPal checkout is unavailable.");
-          }
-          return data.id;
-        },
-        onApprove: async (data) => {
-          const response = await fetch("/api/capture-paypal-order", {
-            method: "POST",
-            headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({ orderId: data.orderID })
-          });
-          const capture = await response.json();
-          if (!response.ok) {
-            throw new Error(capture.error || "PayPal payment could not be captured.");
-          }
-          cart.clear();
-          cartMessage.textContent = "PayPal payment received. Thank you.";
-          renderCart();
-        },
-        onError: (error) => {
-          cartMessage.textContent = error.message || "PayPal checkout failed.";
-        }
-      }).render("#paypalButtonContainer");
-    }
-
-    renderCart();
-    shippingCountry.addEventListener("change", renderCart);
-    loadPayPalCheckout();
-  </script>
+    <footer class="site-footer">
+      <div class="shell footer-inner">
+        <div>
+          <strong>Maple Cast</strong>
+          <p>独立的会员咨询页面，与 Claude 和 Anthropic 无隶属关系。</p>
+        </div>
+        <a href="#top">回到顶部</a>
+      </div>
+    </footer>
+  </div>
 </body>
 </html>

@@ -1,13 +1,10 @@
-# Maple Cast Fishing Tackle
+# Maple Cast · Claude 会员咨询
 
-Static homepage for Maple Cast, prepared for GitHub backup and Vercel deployment.
+www.maplecastshop.com 的中文套餐咨询页面。页面使用静态 HTML、CSS 和 JavaScript，套餐价格与额度以 [Claude 官方定价](https://claude.com/pricing)为依据。咨询通过页面公布的微信号进行。
 
-## Structure
+## 本地运行
 
-- `index.html` - deployable homepage
-- `assets/` - logo, packaging, and fishing imagery
-- `vercel.json` - Vercel static-site settings
+- 执行 `python -m http.server 8000 --bind 127.0.0.1`，在浏览器打开 `http://127.0.0.1:8000`。
+- 执行 `node --test` 运行测试。
 
-## Deploy
-
-Import this GitHub repository into Vercel. Vercel can deploy it as a static project with no build command and `.` as the output directory.
+Vercel 的 `maple-cast` 项目使用仓库根目录部署。改版前的渔具站源码可在提交 `7bf56807ea41d39afeb9e82da5f1a4a4c85d604a` 中查看。
