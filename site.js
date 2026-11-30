@@ -3,9 +3,9 @@ const wechatId = document.querySelector("#wechat-id");
 const copyButton = document.querySelector("#copy-wechat");
 const copyStatus = document.querySelector("#copy-status");
 
-for (const link of document.querySelectorAll("[data-plan]")) {
+for (const link of document.querySelectorAll("[data-topic]")) {
   link.addEventListener("click", () => {
-    contactHint.textContent = `添加微信，注明你想了解 ${link.dataset.plan}。`;
+    contactHint.textContent = `复制微信号，添加时备注「${link.dataset.topic}」。`;
   });
 }
 

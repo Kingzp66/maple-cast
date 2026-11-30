@@ -1,6 +1,6 @@
 # Maple Cast · Claude 会员咨询
 
-www.maplecastshop.com 的中文套餐咨询页面。页面使用静态 HTML、CSS 和 JavaScript，套餐价格与额度以 [Claude 官方定价](https://claude.com/pricing)为依据。咨询通过页面公布的微信号进行。
+www.maplecastshop.com 的中文 Claude 代充、成品号和纯净使用环境教程咨询页面。页面使用静态 HTML、CSS 和 JavaScript，套餐价格与额度以 [Claude 官方定价](https://claude.com/pricing)为依据。咨询通过页面公布的微信号进行。
 
 ## 本地运行
 

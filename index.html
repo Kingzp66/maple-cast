@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="比较 Claude Pro、Max 与 Ultra 的套餐、使用额度和计费周期。通过微信咨询 Maple Cast。">
+  <meta name="description" content="Maple Cast 提供 Claude 代充、成品号和纯净使用环境教程咨询。比较 Pro、Max 与 Ultra 套餐，通过微信联系我们。">
   <meta name="theme-color" content="#141c35">
   <link rel="canonical" href="https://www.maplecastshop.com/">
   <link rel="stylesheet" href="/site.css">
   <script src="/site.js" defer></script>
-  <title>Claude 会员咨询｜Maple Cast</title>
+  <title>Claude 代充、成品号与环境教程｜Maple Cast</title>
 </head>
 <body>
   <a class="skip-link" href="#main">跳到主要内容</a>
@@ -19,8 +19,9 @@
         Maple Cast
       </a>
       <nav aria-label="主导航">
+        <a href="#services">代充与成品号</a>
         <a href="#plans">会员套餐</a>
-        <a href="#faq">常见问题</a>
+        <a href="#environment">环境教程</a>
         <a class="nav-contact" href="#contact">微信咨询</a>
       </nav>
     </header>
@@ -28,28 +29,46 @@
     <main id="main">
       <section class="shell hero" aria-labelledby="hero-title">
         <div class="hero-copy">
-          <p class="eyebrow">Claude 会员咨询</p>
-          <h1 id="hero-title">选适合你的<br>Claude 套餐</h1>
-          <p class="hero-description">从日常写作到长时间跑 Claude Code，比较 Pro、Max 和 Ultra 的价格与使用额度。</p>
-          <a class="button button-bright" href="#plans">查看套餐</a>
+          <h1 id="hero-title">Claude 会员<br>代充与成品号</h1>
+          <p class="hero-description">比较 Pro、Max 和 Ultra，按你的账号情况咨询开通方式。首次使用可先查看纯净使用环境教程。</p>
+          <a class="button button-bright" href="#plans">查看会员套餐</a>
         </div>
-        <div class="usage-panel">
-          <div class="usage-heading">
-            <span>每周用量对比</span>
-            <span class="usage-caption">以 Pro 为基准</span>
+
+        <nav class="quick-nav" aria-label="按需求选择服务">
+          <a href="#topup">
+            <span class="service-marker" aria-hidden="true">＋</span>
+            <span><strong>已有 Claude 账号</strong><span>了解本人账号代充</span></span>
+          </a>
+          <a href="#ready-account">
+            <span class="service-marker" aria-hidden="true">◈</span>
+            <span><strong>咨询 Claude 成品号</strong><span>了解会员状态与交付条件</span></span>
+          </a>
+          <a href="#environment">
+            <span class="service-marker" aria-hidden="true">✓</span>
+            <span><strong>配置纯净使用环境</strong><span>浏览器、客户端与登录排查</span></span>
+          </a>
+        </nav>
+      </section>
+
+      <section id="services" class="content-section services-section" aria-labelledby="services-title">
+        <div class="shell">
+          <div class="section-heading">
+            <h2 id="services-title">选择服务</h2>
           </div>
-          <div class="usage-rows">
-            <div class="usage-row">
-              <span>Pro</span><span class="track" aria-hidden="true"><span class="fill fill-pro"></span></span><b>1×</b>
-            </div>
-            <div class="usage-row">
-              <span>Max</span><span class="track" aria-hidden="true"><span class="fill fill-max"></span></span><b>5×</b>
-            </div>
-            <div class="usage-row">
-              <span>Ultra</span><span class="track" aria-hidden="true"><span class="fill fill-ultra"></span></span><b>10×</b>
-            </div>
+          <div class="service-grid">
+            <article id="topup" class="service-card">
+              <p class="eyebrow">已有本人账号</p>
+              <h3>Claude 代充</h3>
+              <p>适合已有 Claude 账号、想开通会员或咨询升级的人。添加微信时说明当前套餐和目标套餐，先确认可行的开通方式。</p>
+              <a class="button button-outline" href="#contact" data-topic="Claude 代充">咨询代充</a>
+            </article>
+            <article id="ready-account" class="service-card">
+              <p class="eyebrow">了解已开通的账号</p>
+              <h3>Claude 成品号</h3>
+              <p>想了解已开通会员的账号，可以先问清可选套餐、剩余订阅时间、账号归属和交付条件。可用情况以微信沟通为准。</p>
+              <a class="button button-outline" href="#contact" data-topic="Claude 成品号">咨询成品号</a>
+            </article>
           </div>
-          <p>实际用量取决于模型、对话长度及任务规模。</p>
         </div>
       </section>
 
@@ -57,10 +76,10 @@
         <div class="shell">
           <div class="section-heading">
             <div>
-              <p class="eyebrow">套餐与价格</p>
-              <h2 id="plans-title">比较 Claude 个人会员</h2>
+              <p class="eyebrow">Claude 官方参考价</p>
+              <h2 id="plans-title">比较个人会员套餐</h2>
             </div>
-            <p>以下为 Claude 官方公开美元价格，未含税。实际费用以官方结算页面为准。</p>
+            <p>以下为 Claude 官方公开美元价格，未含税。代充与成品号的报价请微信确认。</p>
           </div>
 
           <div class="plan-grid">
@@ -74,7 +93,7 @@
                 <li>包含 Claude Code</li>
                 <li>用 Projects 管理对话和资料</li>
               </ul>
-              <a class="button button-outline" href="#contact" data-plan="Claude Pro" aria-label="微信咨询 Claude Pro">微信咨询</a>
+              <a class="button button-outline" href="#contact" data-topic="Claude Pro 套餐" aria-label="微信咨询 Claude Pro">微信咨询</a>
             </article>
             <article class="plan plan-featured">
               <h3>Claude Max</h3>
@@ -86,7 +105,7 @@
                 <li>高峰期优先使用</li>
                 <li>每月 $100 的 Claude 平台 API 额度</li>
               </ul>
-              <a class="button button-dark" href="#contact" data-plan="Claude Max" aria-label="微信咨询 Claude Max">微信咨询</a>
+              <a class="button button-dark" href="#contact" data-topic="Claude Max 套餐" aria-label="微信咨询 Claude Max">微信咨询</a>
             </article>
             <article class="plan">
               <h3>Claude Ultra</h3>
@@ -98,35 +117,52 @@
                 <li>已验证账号免 5 小时用量限制</li>
                 <li>每月 $200 的 Claude 平台 API 额度</li>
               </ul>
-              <a class="button button-outline" href="#contact" data-plan="Claude Ultra" aria-label="微信咨询 Claude Ultra">微信咨询</a>
+              <a class="button button-outline" href="#contact" data-topic="Claude Ultra 套餐" aria-label="微信咨询 Claude Ultra">微信咨询</a>
             </article>
           </div>
           <p class="source-note">用量、API 额度及其使用条件见 <a href="https://claude.com/pricing">Claude 官方定价说明</a>。</p>
         </div>
       </section>
 
+      <section id="environment" class="content-section environment-section" aria-labelledby="environment-title">
+        <div class="shell environment-layout">
+          <div class="environment-intro">
+            <h2 id="environment-title">纯净使用环境教程</h2>
+            <p>用独立的浏览器配置或官方客户端打开 Claude。有登录、安装或扩展权限问题，也可以通过微信咨询。</p>
+            <a class="button button-dark" href="#contact" data-topic="纯净使用环境教程">咨询环境配置</a>
+          </div>
+          <ol class="environment-steps">
+            <li>
+              <h3>准备浏览器或客户端</h3>
+              <p>更新浏览器，在 Chrome 或 Edge 的个人资料菜单中新建一个配置。把 Claude 放在这个配置里使用，只启用确实需要、来源可信的扩展。也可以安装 <a href="https://claude.com/download">Claude 官方客户端</a>。</p>
+            </li>
+            <li>
+              <h3>检查网络并自行登录</h3>
+              <p>先核对你当前所在地是否在 <a href="https://www.anthropic.com/legal/supported-regions">官方支持地区</a>内。通过可信网络打开 Claude，并使用自己的邮箱或 Google 账号完成登录。登录邮件和验证码由本人处理。</p>
+            </li>
+            <li>
+              <h3>排查登录或加载问题</h3>
+              <p>先确认你用的是订阅对应的邮箱和登录方式。页面加载异常时，检查浏览器扩展或换用官方客户端。微信咨询时发设备、系统版本和去除敏感信息的报错截图即可。</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
       <section id="faq" class="content-section faq-section" aria-labelledby="faq-title">
         <div class="shell faq-layout">
-          <div>
-            <p class="eyebrow">订阅前须知</p>
-            <h2 id="faq-title">常见问题</h2>
-          </div>
+          <h2 id="faq-title">常见问题</h2>
           <div class="faq-list">
+            <details>
+              <summary>代充和成品号有什么区别？</summary>
+              <p>代充咨询以你现有账号的套餐为起点。成品号咨询关注已开通账号的会员状态、归属及交付条件。Anthropic 的个人条款限制共享账号和登录凭证，详情见 <a href="https://www.anthropic.com/legal/consumer-terms">Claude 消费者服务条款</a>。</p>
+            </details>
             <details>
               <summary>三个套餐都可以使用 Claude Code 吗？</summary>
               <p>可以。根据 Claude 官方说明，Pro、Max 和 Ultra 都包含 Claude Code。终端和 Claude 网页、桌面、手机端共享套餐用量。</p>
             </details>
             <details>
-              <summary>还在免费版，应该从哪个套餐开始？</summary>
-              <p>如果主要是写作、整理资料和偶尔编程，可以先看 Pro。经常需要全天跑 Claude Code 或频繁触及用量上限，再比较 Max 的用量与价格。</p>
-            </details>
-            <details>
-              <summary>订阅是否会自动续费？</summary>
-              <p>Claude 订阅通常按所选周期自动续费。你可以在原订阅渠道管理或取消续费。具体操作请查看 <a href="https://support.claude.com/en/articles/8325618-paid-plan-billing-faqs">Claude 官方账单帮助</a>。</p>
-            </details>
-            <details>
-              <summary>添加微信后需要提供什么信息？</summary>
-              <p>说明你感兴趣的套餐或主要用途即可。请勿发送 Claude 密码、验证码或付款资料。</p>
+              <summary>添加微信时需要提供什么信息？</summary>
+              <p>备注「代充」「成品号」或「环境教程」。如果已经选好套餐，可以一并写上。请勿发送密码、一次性验证码、登录链接、Session Key 或付款资料。</p>
             </details>
           </div>
         </div>
@@ -137,7 +173,7 @@
           <div>
             <p class="eyebrow">微信咨询</p>
             <h2 id="contact-title">联系 Maple Cast</h2>
-            <p id="contact-hint">添加微信，告诉我们你想了解的套餐。</p>
+            <p id="contact-hint" aria-live="polite">复制微信号，在微信里搜索添加，备注你想了解的服务。</p>
           </div>
           <div class="contact-card">
             <div>
@@ -155,7 +191,7 @@
       <div class="shell footer-inner">
         <div>
           <strong>Maple Cast</strong>
-          <p>独立的会员咨询页面，与 Claude 和 Anthropic 无隶属关系。</p>
+          <p>独立的 Claude 会员咨询页面，与 Anthropic 无隶属关系。</p>
         </div>
         <a href="#top">回到顶部</a>
       </div>
